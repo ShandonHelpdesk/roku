@@ -1,7 +1,7 @@
 {
-  "type": "images",
-  "seconds_per_slide": 8,
-  "files": [
-    "Go vetical.png"
-  ]
+  "type": "video",
+  "file": "Welcome_1080x1920.mp4",
+  "poster": "Welcome_1080x1920.poster.jpg",
+  "source_id": "quickXorHash:fiGLVdnubil1V9QqvUbLp7VQj2g=",
+  "render_id": "rot=cw;max=40;tgt=32;crf=20;shrink=0;v3"
 }
